@@ -1,0 +1,17 @@
+{
+  "name": "kita-website-security",
+  "displayName": "Kita Website Security",
+  "version": "0.9.2",
+  "description": "Ask Claude about your verified websites in the Kita desktop app: weekly review, findings, fix guides and Cloudflare protection. Changes are proposed and only happen after you approve them inside Kita.",
+  "author": {
+    "name": "Kita"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "website",
+    "monitoring",
+    "cloudflare",
+    "small business"
+  ]
+}
