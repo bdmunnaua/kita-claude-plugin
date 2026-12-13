@@ -1,0 +1,15 @@
+{
+  "name": "kita",
+  "owner": { "name": "Kita" },
+  "metadata": {
+    "description": "Plugins for the Kita website security desktop app."
+  },
+  "plugins": [
+    {
+      "name": "kita-website-security",
+      "source": "./",
+      "description": "Ask Claude about your verified websites in the Kita desktop app. Changes only happen after you approve them in Kita.",
+      "category": "security"
+    }
+  ]
+}

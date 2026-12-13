@@ -8,6 +8,19 @@ This plugin connects Claude to **Kita**, a desktop app that watches small-busine
 - At least one website added and verified in Kita. Kita refuses to look at websites whose ownership has not been proven.
 - Local MCP servers run in Claude Code and in Cowork sessions on your computer.
 
+## Install
+
+1. Install and activate Kita, and verify at least one website in it.
+2. **Claude Desktop:** double-click `Kita.mcpb` (it comes with the Kita download) and choose **Install**.
+3. **Claude Code:** run these two commands inside Claude Code, then restart it:
+
+```
+/plugin marketplace add bdmunnaua/kita-claude-plugin
+/plugin install kita-website-security@kita
+```
+
+Then ask, for example: "Show my weekly website review from Kita."
+
 ## What Claude can do through Kita
 
 - Read your weekly review, latest findings, alerts and fix guides.
