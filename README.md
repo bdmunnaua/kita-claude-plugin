@@ -34,7 +34,7 @@ The plugin runs entirely on your computer. `KitaConnector` reads your Kita data 
 
 ## Support
 
-Use **Support** inside the Kita app to message the Kita team.
+Use **Support** inside the Kita app, or see https://kita-security.com/support. Full privacy policy: https://kita-security.com/privacy
 
 ## License
 
